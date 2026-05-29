@@ -4,12 +4,12 @@ import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.0/firebas
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDoTc1slte2xFZDIg45DchDvpZXJYafIYI",
-  authDomain: "jivan-sahay.firebaseapp.com",
+  apiKey: "bla bla ",
+  authDomain: "bla ",
   projectId: "jivan-sahay",
-  storageBucket: "jivan-sahay.firebasestorage.app",
-  messagingSenderId: "717175213034",
-  appId: "1:717175213034:web:956d762b63db6be70c0093"
+  storageBucket: "bla",
+  messagingSenderId: "bla",
+  appId: "bla bla"
 };
 
 // Initialize Firebase
